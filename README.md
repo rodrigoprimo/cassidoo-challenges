@@ -22,7 +22,7 @@ To run the tests:
 
 ### PHP
 
-For PHP tests, the [Pest](https://pestphp.com/) library is used, these tests are located inside the `tests` folder. Also [PHPStan](https://phpstan.org/) and [PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer) are used to ensure the quality of the code.
+For PHP tests, the [Pest](https://pestphp.com/) library is used, these tests are located inside the `tests` folder. Also [PHPStan](https://phpstan.org/) and [PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer) are used to ensure the quality of the code.
 
 To run the tests:
 
